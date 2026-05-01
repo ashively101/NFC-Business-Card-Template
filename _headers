@@ -1,0 +1,10 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: interest-cohort=()
+
+/data.json
+  Cache-Control: no-cache
+
+/photo.jpg
+  Cache-Control: public, max-age=2592000

@@ -1,0 +1,26 @@
+{
+  "name": "Jane Doe",
+  "title": "Job Title | Company",
+  "tagline": "A short tagline that describes what you do.",
+  "phone": "+15555555555",
+  "email": "you@example.com",
+  "additionalEmails": ["personal@example.com"],
+  "website": "https://example.com",
+  "address": {
+    "street": "123 Main Street",
+    "city": "Your City",
+    "state": "ST",
+    "zip": "00000",
+    "country": "USA"
+  },
+  "photo": "./photo.jpg",
+  "socials": [
+    { "label": "LinkedIn",  "url": "https://www.linkedin.com/in/your-handle/" },
+    { "label": "Facebook",  "url": "https://facebook.com/your-handle" },
+    { "label": "Instagram", "url": "https://instagram.com/your-handle" },
+    { "label": "X",         "url": "https://x.com/your-handle" },
+    { "label": "GitHub",    "url": "https://github.com/your-handle" },
+    { "label": "YouTube",   "url": "https://youtube.com/@your-handle" }
+  ],
+  "accent": "#0A84FF"
+}
